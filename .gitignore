@@ -1,4 +1,20 @@
-# Miscellaneous
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+flutter_export_environment.sh
+
+# Env files (API keys)
+.env
+assets/.env
+
+# IDE / Editor
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log# Miscellaneous
 *.class
 *.log
 *.pyc
